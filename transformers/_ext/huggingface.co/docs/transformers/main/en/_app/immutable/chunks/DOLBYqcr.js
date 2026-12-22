@@ -1,0 +1,1 @@
+function a(t){if(/^\/docs\//.test(t)){const s=t.slice(1).split("/");s.shift();const n=s.shift(),e=/^(?:(master|main)|v[\d.]+(rc\d+)?|pr_\d+)$/.test(s[0])?s.shift():"main",r=/^[a-z]{2}(-[A-Za-z]{2})?$/.test(s[0])?s.shift():"en",i=s.join("/");if(n==="transformers"&&e==="main"&&r==="en")return`/docs/transformers/main/en/${i}`}}export{a as g};

@@ -1,0 +1,28 @@
+/* Controls that cannot work in this set; written by _scripts/remove_dead_ui.py */
+/* dead links in running text look like text */
+a:not([href]):not([onclick]):not([role]) { color: inherit !important; text-decoration: none !important; border-bottom: 0 !important; cursor: inherit !important; }
+a:not([href]):not([onclick]):not([role]) * { text-decoration: none !important; }
+a:not([href])::after { content: none !important; }
+header nav { display: none !important; }
+header button { display: none !important; }
+header .min-w-0.flex-1 > .min-w-0 { display: none !important; }
+button { display: none !important; }
+select { display: none !important; }
+button + svg { display: none !important; }
+select + svg { display: none !important; }
+h1 + svg:has(+ select) { display: none !important; }
+dialog { display: none !important; }
+.colab-dropdown { display: none !important; }
+.flex:has(> .colab-dropdown) { display: none !important; }
+a:not([href]):has(> img[alt*="Colab" i]) { display: none !important; }
+.max-w-4xl:has(> div > div > a:not([href]) > button) { display: none !important; }
+a.not-prose:not([href]) { display: none !important; }
+a[class*="!ml-auto"]:not([href]) { display: none !important; }
+a.rounded-lg:not([href]) { display: none !important; }
+a.group:not([href]) { display: none !important; }
+.select-none.cursor-pointer.border { display: none !important; }
+.offline-group { cursor: pointer; justify-content: space-between; padding-right: .75rem; }
+.offline-group::after { content: '▶'; content: '▶' / ''; font-size: .6rem; color: #9ca3af; transition: transform .12s; }
+.offline-group[aria-expanded="true"]::after { transform: rotate(90deg); }
+.offline-group:focus-visible { outline: 2px solid #6366f1; outline-offset: -2px; border-radius: 6px; }
+@media (max-width: 1023.9px) { nav.offline-open { display: flex !important; max-height: 65vh; border-bottom: 1px solid rgba(128,128,128,.3); } }

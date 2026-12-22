@@ -1,0 +1,1 @@
+import"./DsnmJJEf.js";import{t as e,a as p,d as i,c as n,g as m,r as c}from"./DGxd7hEC.js";import{s as l}from"./DIDdACb8.js";import{c as f,d}from"./C-zxg7TS.js";import{p as g}from"./hD794eHD.js";var u=i("<blockquote><!></blockquote>");function w(r,a){let t=g(a,"warning",3,!1);var o=u(),s=n(o);l(s,()=>a.children??m),c(o),e(()=>f(o,1,d(t()?"warning":"tip"))),p(r,o)}export{w as T};
